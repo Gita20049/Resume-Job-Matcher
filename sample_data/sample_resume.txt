@@ -1,0 +1,28 @@
+Gitanjali Khochare
+Final Year ECE Student | Aspiring Data Scientist
+
+SKILLS
+Python, SQL, Power BI, DAX, Power Query, Streamlit, FAISS, Pandas, NumPy,
+Sentence Transformers, Gemini API, Data Visualization, Machine Learning basics,
+Git, GitHub, ReportLab
+
+PROJECTS
+AI Business Intelligence Copilot
+Built a full-stack Streamlit application with CSV/Excel upload and AI summaries,
+natural language to SQL conversion using DuckDB, Plotly chart generation,
+time-series forecasting, a RAG-based PDF chatbot using FAISS and Sentence
+Transformers, and a Gemini API powered KPI explainer.
+
+RAG Chatbot
+Built a retrieval augmented generation chatbot using Python, Streamlit, Gemini API
+and FAISS with a modular nine-file project structure.
+
+Power BI HR Analytics Dashboard
+Created an HR analytics dashboard using Power BI, DAX measures and Power Query
+transformations, uploaded and documented on GitHub.
+
+EDUCATION
+B.E. Electronics and Telecommunication Engineering, CGPA 7.35
+
+INTERNSHIP
+SQL Internship at Codtech IT Solutions

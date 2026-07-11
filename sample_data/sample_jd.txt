@@ -1,0 +1,14 @@
+Job Title: Data Scientist (Entry Level)
+
+We are looking for a Data Scientist to join our analytics team.
+
+Requirements:
+- Strong proficiency in Python and SQL
+- Experience with machine learning libraries such as scikit-learn or XGBoost
+- Familiarity with data visualization tools like Power BI or Tableau
+- Understanding of vector databases and embeddings (FAISS, Pinecone, or similar)
+- Experience building applications with LLM APIs (OpenAI, Gemini, or similar)
+- Knowledge of AWS cloud services (S3, Glue, Athena) is a plus
+- Experience with Streamlit or Flask for building data apps
+- Strong communication and problem-solving skills
+- Bachelor's degree in Computer Science, Engineering, or related field
